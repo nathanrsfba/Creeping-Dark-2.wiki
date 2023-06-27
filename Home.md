@@ -41,5 +41,5 @@ More Information
 ----------------
 
 * For FAQ, changelog, and server installation instructions, see the [Readme](https://github.com/nathanrsfba/Creeping-Dark-2#readme)
-* To see what's in the pack, check the [Mod List](https://github.com/nathanrsfba/creeping-dark/wiki/Mod-List)
-* To see an overview of the progression, see the [Progression Overview](https://github.com/nathanrsfba/creeping-dark/wiki/Progression-Overview)
+* To see what's in the pack, check the [Mod List](https://github.com/nathanrsfba/Creeping-Dark-2/wiki/Mod-List)
+* To see an overview of the progression, see the [Progression Overview](https://github.com/nathanrsfba/Creeping-Dark-2/wiki/Progression-Overview)
