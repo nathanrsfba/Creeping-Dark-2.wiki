@@ -26,7 +26,9 @@ function, and some brand new mods have premiered.
 Installation
 ------------
 
-See the section in the [Readme](https://github.com/nathanrsfba/Creeping-Dark-2#installation)
+The pack is [now available on CurseForge](https://www.curseforge.com/minecraft/modpacks/creeping-dark-ii).
+
+The [Readme](https://github.com/nathanrsfba/Creeping-Dark-2#installation) has information on manually installing from the pack file if you're so inclined.
 
 Progression
 -----------
